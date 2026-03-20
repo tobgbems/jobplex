@@ -1,0 +1,73 @@
+[
+  {
+    "id": "emp-1",
+    "name": "Aurora Systems",
+    "industry": "Technology",
+    "location": "Austin, TX",
+    "description": "We build modern tools for teams that care about speed, reliability, and great user experience.",
+    "website": "https://aurorasystems.example.com",
+    "logo": {
+      "initials": "AS",
+      "bg": "#F5A623",
+      "fg": "#0A2342"
+    },
+    "openRoles": ["job-1", "job-2"]
+  },
+  {
+    "id": "emp-2",
+    "name": "Harbor Capital",
+    "industry": "Finance",
+    "location": "New York, NY",
+    "description": "We combine data and discipline to help investors make better decisions.",
+    "website": "https://harborcapital.example.com",
+    "logo": {
+      "initials": "HC",
+      "bg": "#0A2342",
+      "fg": "#F5A623"
+    },
+    "openRoles": ["job-3", "job-4"]
+  },
+  {
+    "id": "emp-3",
+    "name": "CedarCare Health",
+    "industry": "Healthcare",
+    "location": "Seattle, WA",
+    "description": "We support patient care with reliable clinical workflows and consistent data quality.",
+    "website": "https://cedarcare.example.com",
+    "logo": {
+      "initials": "CH",
+      "bg": "#EAF3FF",
+      "fg": "#0A2342"
+    },
+    "openRoles": ["job-5", "job-6"]
+  },
+  {
+    "id": "emp-4",
+    "name": "Studio Meridian",
+    "industry": "Design",
+    "location": "San Francisco, CA",
+    "description": "A design studio focused on typography, systems, and brand consistency across products and campaigns.",
+    "website": "https://studiomeridian.example.com",
+    "logo": {
+      "initials": "SM",
+      "bg": "#F5A623",
+      "fg": "#0A2342"
+    },
+    "openRoles": ["job-7", "job-8"]
+  },
+  {
+    "id": "emp-5",
+    "name": "BrightWave Marketing",
+    "industry": "Marketing",
+    "location": "Miami, FL",
+    "description": "We help brands grow with thoughtful campaigns, clear messaging, and measurable results.",
+    "website": "https://brightwave.example.com",
+    "logo": {
+      "initials": "BW",
+      "bg": "#0A2342",
+      "fg": "#F5A623"
+    },
+    "openRoles": ["job-9", "job-10"]
+  }
+]
+

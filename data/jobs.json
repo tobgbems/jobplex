@@ -1,0 +1,183 @@
+[
+  {
+    "id": "job-1",
+    "title": "Frontend Engineer",
+    "company": "Aurora Systems",
+    "location": "Austin, TX",
+    "salary": "$120k-$160k",
+    "category": "Tech",
+    "type": "Full-time",
+    "description": "Build fast, accessible user interfaces for our product suite. You will collaborate with design and backend teams to ship polished features from concept to production.",
+    "requirements": [
+      "Strong JavaScript and UI fundamentals",
+      "Experience with React and component-based design",
+      "Comfortable working with APIs and async UI",
+      "Attention to accessibility and performance"
+    ],
+    "postedDate": "2026-03-12",
+    "employerId": "emp-1"
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Engineer (Node.js)",
+    "company": "Aurora Systems",
+    "location": "Remote (US)",
+    "salary": "$130k-$170k",
+    "category": "Tech",
+    "type": "Contract",
+    "description": "Own backend services that power reporting and workflows. You will design endpoints, improve reliability, and help optimize data pipelines.",
+    "requirements": [
+      "Node.js experience with REST APIs",
+      "Ability to design simple data models",
+      "Good debugging and observability habits",
+      "Familiarity with testing and CI"
+    ],
+    "postedDate": "2026-03-05",
+    "employerId": "emp-1"
+  },
+  {
+    "id": "job-3",
+    "title": "Product Analyst",
+    "company": "Harbor Capital",
+    "location": "New York, NY",
+    "salary": "$95k-$120k",
+    "category": "Finance",
+    "type": "Full-time",
+    "description": "Analyze product performance and customer behavior to guide roadmap decisions. Build dashboards, write clear analysis, and partner with product and engineering.",
+    "requirements": [
+      "Experience with analytics and data visualization",
+      "SQL skills (or strong equivalent)",
+      "Comfort with metrics, funnels, and experimentation",
+      "Clear communication with non-technical teams"
+    ],
+    "postedDate": "2026-03-09",
+    "employerId": "emp-2"
+  },
+  {
+    "id": "job-4",
+    "title": "Investment Operations Associate",
+    "company": "Harbor Capital",
+    "location": "Chicago, IL",
+    "salary": "$70k-$95k",
+    "category": "Finance",
+    "type": "Part-time",
+    "description": "Support daily investment operations, reconciliation, and document tracking. This role is ideal for detail-oriented people who enjoy structured workflows.",
+    "requirements": [
+      "Strong attention to detail",
+      "Basic finance knowledge (or willingness to learn)",
+      "Experience with spreadsheets",
+      "Reliable, organized work style"
+    ],
+    "postedDate": "2026-03-01",
+    "employerId": "emp-2"
+  },
+  {
+    "id": "job-5",
+    "title": "Clinical Data Coordinator",
+    "company": "CedarCare Health",
+    "location": "Seattle, WA",
+    "salary": "$75k-$105k",
+    "category": "Healthcare",
+    "type": "Full-time",
+    "description": "Coordinate clinical data workflows and ensure records are complete and accurate. Work closely with clinical teams to improve data quality and reduce rework.",
+    "requirements": [
+      "Experience with data entry and QA workflows",
+      "Familiarity with healthcare terminology (helpful)",
+      "Strong organizational skills",
+      "Ability to spot inconsistencies quickly"
+    ],
+    "postedDate": "2026-03-08",
+    "employerId": "emp-3"
+  },
+  {
+    "id": "job-6",
+    "title": "Medical Billing Specialist",
+    "company": "CedarCare Health",
+    "location": "Remote (US)",
+    "salary": "$55k-$75k",
+    "category": "Healthcare",
+    "type": "Contract",
+    "description": "Handle billing review, claim submission support, and follow-ups. You will help keep reimbursements accurate by maintaining clear documentation and verifying requirements.",
+    "requirements": [
+      "Experience with billing workflows",
+      "Strong attention to detail",
+      "Clear documentation habits",
+      "Comfort working with remote collaboration"
+    ],
+    "postedDate": "2026-02-26",
+    "employerId": "emp-3"
+  },
+  {
+    "id": "job-7",
+    "title": "UI/UX Designer",
+    "company": "Studio Meridian",
+    "location": "San Francisco, CA",
+    "salary": "$110k-$150k",
+    "category": "Design",
+    "type": "Full-time",
+    "description": "Design intuitive product experiences with strong visual systems. You will translate research and requirements into wireframes, interactive prototypes, and production-ready specs.",
+    "requirements": [
+      "Portfolio showing end-to-end product design",
+      "Strong knowledge of typography and layout",
+      "Experience designing component systems",
+      "Ability to collaborate with engineers"
+    ],
+    "postedDate": "2026-03-11",
+    "employerId": "emp-4"
+  },
+  {
+    "id": "job-8",
+    "title": "Brand Designer",
+    "company": "Studio Meridian",
+    "location": "Los Angeles, CA",
+    "salary": "$85k-$120k",
+    "category": "Design",
+    "type": "Contract",
+    "description": "Create cohesive brand assets across web, social, and print. You will develop brand guidelines, logos, and campaign visuals while maintaining consistency and quality.",
+    "requirements": [
+      "Strong brand and visual design fundamentals",
+      "Experience with style guides and asset libraries",
+      "Good typography and color sense",
+      "Ability to iterate quickly with feedback"
+    ],
+    "postedDate": "2026-03-03",
+    "employerId": "emp-4"
+  },
+  {
+    "id": "job-9",
+    "title": "Growth Marketing Manager",
+    "company": "BrightWave Marketing",
+    "location": "Miami, FL",
+    "salary": "$90k-$130k",
+    "category": "Marketing",
+    "type": "Full-time",
+    "description": "Lead growth experiments across channels, optimize landing pages, and partner with content teams. You will focus on metrics and measurable outcomes.",
+    "requirements": [
+      "Experience running marketing experiments",
+      "Comfort with performance metrics",
+      "Strong copy/creative collaboration skills",
+      "Analytical mindset and good reporting"
+    ],
+    "postedDate": "2026-03-10",
+    "employerId": "emp-5"
+  },
+  {
+    "id": "job-10",
+    "title": "Content Strategist",
+    "company": "BrightWave Marketing",
+    "location": "Remote (US)",
+    "salary": "$65k-$95k",
+    "category": "Marketing",
+    "type": "Part-time",
+    "description": "Plan content that attracts and converts: blogs, landing page copy, and marketing emails. You will build content calendars and ensure every piece aligns with our audience goals.",
+    "requirements": [
+      "Strong writing and editing skills",
+      "Experience with content calendars",
+      "Ability to craft clear value propositions",
+      "Comfort collaborating with designers and marketers"
+    ],
+    "postedDate": "2026-03-06",
+    "employerId": "emp-5"
+  }
+]
+

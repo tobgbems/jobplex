@@ -1,0 +1,140 @@
+[
+  {
+    "id": "sec-1",
+    "name": "Maya Chen",
+    "title": "Frontend Engineer",
+    "bio": "I build clean interfaces and accessible components. I love turning design ideas into fast, reliable experiences.",
+    "skills": [
+      "React",
+      "Next.js",
+      "JavaScript",
+      "Accessibility",
+      "UI Performance"
+    ],
+    "experience": [
+      {
+        "company": "Northwind Labs",
+        "title": "Frontend Developer",
+        "years": 3
+      },
+      {
+        "company": "Paper Lantern Studio",
+        "title": "UI Engineer",
+        "years": 2
+      }
+    ],
+    "location": "Austin, TX",
+    "email": "maya.chen@example.com"
+  },
+  {
+    "id": "sec-2",
+    "name": "Daniel Wright",
+    "title": "Backend Engineer",
+    "bio": "I design reliable APIs and services. My focus is on observability, clear data models, and pragmatic engineering.",
+    "skills": ["Node.js", "REST APIs", "Testing", "Debugging", "Observability"],
+    "experience": [
+      {
+        "company": "Harbor Tools",
+        "title": "Backend Engineer",
+        "years": 4
+      },
+      {
+        "company": "Cobalt Systems",
+        "title": "Software Engineer",
+        "years": 1
+      }
+    ],
+    "location": "Remote (US)",
+    "email": "daniel.wright@example.com"
+  },
+  {
+    "id": "sec-3",
+    "name": "Sophia Martinez",
+    "title": "Product Analyst",
+    "bio": "I translate product signals into decisions. I enjoy building dashboards, defining metrics, and improving customer journeys.",
+    "skills": ["SQL", "Dashboards", "Experimentation", "Metrics", "Communication"],
+    "experience": [
+      {
+        "company": "Finch Analytics",
+        "title": "Product Analyst",
+        "years": 3
+      },
+      {
+        "company": "Trailhead Commerce",
+        "title": "Data Analyst",
+        "years": 2
+      }
+    ],
+    "location": "New York, NY",
+    "email": "sophia.martinez@example.com"
+  },
+  {
+    "id": "sec-4",
+    "name": "Jordan Patel",
+    "title": "Clinical Operations Coordinator",
+    "bio": "I manage careful workflows and data quality. I’m detail-driven and I enjoy building systems that reduce errors.",
+    "skills": [
+      "Data Quality",
+      "Healthcare Ops",
+      "Documentation",
+      "Process Improvement"
+    ],
+    "experience": [
+      {
+        "company": "CedarCare Health",
+        "title": "Clinical Coordinator",
+        "years": 4
+      },
+      {
+        "company": "Community Health Network",
+        "title": "Records Assistant",
+        "years": 2
+      }
+    ],
+    "location": "Seattle, WA",
+    "email": "jordan.patel@example.com"
+  },
+  {
+    "id": "sec-5",
+    "name": "Ava Thompson",
+    "title": "UI/UX Designer",
+    "bio": "I create intuitive product experiences with thoughtful typography and strong design systems. I like working closely with engineers.",
+    "skills": ["UX Design", "UI Systems", "Prototyping", "Typography", "Design Ops"],
+    "experience": [
+      {
+        "company": "Studio Meridian",
+        "title": "Product Designer",
+        "years": 3
+      },
+      {
+        "company": "North Square Design",
+        "title": "UX Designer",
+        "years": 2
+      }
+    ],
+    "location": "San Francisco, CA",
+    "email": "ava.thompson@example.com"
+  },
+  {
+    "id": "sec-6",
+    "name": "Noah Brooks",
+    "title": "Content Strategist",
+    "bio": "I plan and write content that matches audience needs. I focus on clear value, consistent messaging, and measurable growth.",
+    "skills": ["Content Strategy", "Copywriting", "SEO Basics", "Editorial Calendar"],
+    "experience": [
+      {
+        "company": "BrightWave Marketing",
+        "title": "Content Strategist",
+        "years": 3
+      },
+      {
+        "company": "Harbor & Co.",
+        "title": "Marketing Writer",
+        "years": 2
+      }
+    ],
+    "location": "Remote (US)",
+    "email": "noah.brooks@example.com"
+  }
+]
+
